@@ -1,0 +1,110 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:e647d5f8d7a1f65f1c53af4c37cf2a5507dba06bd58d0ba5a6dec107356b0d8c",
+      "effects": [
+        "read"
+      ],
+      "id": "bitbucket://host/account/query/twin",
+      "scheme": "bitbucket",
+      "source_id": "BITBUCKET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_bitbucket/connector.manifest.json",
+      "uri": "bitbucket://host/account/query/twin"
+    },
+    {
+      "content_sha256": "sha256:e647d5f8d7a1f65f1c53af4c37cf2a5507dba06bd58d0ba5a6dec107356b0d8c",
+      "effects": [
+        "read"
+      ],
+      "id": "bitbucket://host/auth/query/status",
+      "scheme": "bitbucket",
+      "source_id": "BITBUCKET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_bitbucket/connector.manifest.json",
+      "uri": "bitbucket://host/auth/query/status"
+    },
+    {
+      "content_sha256": "sha256:e647d5f8d7a1f65f1c53af4c37cf2a5507dba06bd58d0ba5a6dec107356b0d8c",
+      "effects": [
+        "write"
+      ],
+      "id": "bitbucket://host/branch/command/archive",
+      "scheme": "bitbucket",
+      "source_id": "BITBUCKET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_bitbucket/connector.manifest.json",
+      "uri": "bitbucket://host/branch/command/archive"
+    },
+    {
+      "content_sha256": "sha256:e647d5f8d7a1f65f1c53af4c37cf2a5507dba06bd58d0ba5a6dec107356b0d8c",
+      "effects": [
+        "write"
+      ],
+      "id": "bitbucket://host/branch/command/delete",
+      "scheme": "bitbucket",
+      "source_id": "BITBUCKET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_bitbucket/connector.manifest.json",
+      "uri": "bitbucket://host/branch/command/delete"
+    },
+    {
+      "content_sha256": "sha256:e647d5f8d7a1f65f1c53af4c37cf2a5507dba06bd58d0ba5a6dec107356b0d8c",
+      "effects": [
+        "write"
+      ],
+      "id": "bitbucket://host/branch/command/restore",
+      "scheme": "bitbucket",
+      "source_id": "BITBUCKET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_bitbucket/connector.manifest.json",
+      "uri": "bitbucket://host/branch/command/restore"
+    },
+    {
+      "content_sha256": "sha256:e647d5f8d7a1f65f1c53af4c37cf2a5507dba06bd58d0ba5a6dec107356b0d8c",
+      "effects": [
+        "write"
+      ],
+      "id": "bitbucket://host/change-request/command/close",
+      "scheme": "bitbucket",
+      "source_id": "BITBUCKET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_bitbucket/connector.manifest.json",
+      "uri": "bitbucket://host/change-request/command/close"
+    },
+    {
+      "content_sha256": "sha256:e647d5f8d7a1f65f1c53af4c37cf2a5507dba06bd58d0ba5a6dec107356b0d8c",
+      "effects": [
+        "read"
+      ],
+      "id": "bitbucket://host/doctor/query/report",
+      "scheme": "bitbucket",
+      "source_id": "BITBUCKET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_bitbucket/connector.manifest.json",
+      "uri": "bitbucket://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:e647d5f8d7a1f65f1c53af4c37cf2a5507dba06bd58d0ba5a6dec107356b0d8c",
+      "effects": [
+        "read"
+      ],
+      "id": "bitbucket://host/repository/query/snapshot",
+      "scheme": "bitbucket",
+      "source_id": "BITBUCKET_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_bitbucket/connector.manifest.json",
+      "uri": "bitbucket://host/repository/query/snapshot"
+    }
+  ],
+  "entry_count": 8,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "BITBUCKET_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_bitbucket/connector.registry.policy",
+  "spec_sha256": "sha256:f62599557aeb020b072d32aa8796f769c6d8c42542e0fa3fcf27f92d3953a51f",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
