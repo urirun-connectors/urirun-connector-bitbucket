@@ -1,0 +1,10 @@
+# wellmanifest.registry/toon@1 projection=BITBUCKET_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[8]{id,uri,source_kind,effects}:
+  bitbucket://host/account/query/twin,bitbucket://host/account/query/twin,connector,read
+  bitbucket://host/auth/query/status,bitbucket://host/auth/query/status,connector,read
+  bitbucket://host/branch/command/archive,bitbucket://host/branch/command/archive,connector,write
+  bitbucket://host/branch/command/delete,bitbucket://host/branch/command/delete,connector,write
+  bitbucket://host/branch/command/restore,bitbucket://host/branch/command/restore,connector,write
+  bitbucket://host/change-request/command/close,bitbucket://host/change-request/command/close,connector,write
+  bitbucket://host/doctor/query/report,bitbucket://host/doctor/query/report,connector,read
+  bitbucket://host/repository/query/snapshot,bitbucket://host/repository/query/snapshot,connector,read

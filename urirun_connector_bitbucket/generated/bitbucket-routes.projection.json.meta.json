@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:1e921eb44bc45b0dc3078e95be926c07091436b524e668ac386a9e9f6e1ea38c",
+  "entryCount": 8,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:a92c7533c068fbec5aedf55dcd66e7b84b4892702cd6f7dc16849511348497f5",
+      "format": "toon@1",
+      "path": "urirun_connector_bitbucket/generated/bitbucket-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "BITBUCKET_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:342593517550144e3ef4eab4728e6170839ce2e0a3b1a6507a0ddbb0a4d2771f",
+  "source": "urirun_connector_bitbucket/connector.registry.policy",
+  "specSha256": "sha256:f62599557aeb020b072d32aa8796f769c6d8c42542e0fa3fcf27f92d3953a51f",
+  "target": "urirun_connector_bitbucket/generated/bitbucket-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
